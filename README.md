@@ -120,7 +120,7 @@ Open `http://localhost:8501` in your browser.
 
 ## Internship Details
 
-- **Intern ID:** YOUR_INTERN_ID_HERE
-- **Organization:** Codtech IT Solutions
+- **Intern ID:** CITS6178
+- **Organization:** Codtech IT Solutions Private Limited
 - **Domain:** Artificial Intelligence & Machine Learning
 - **Project:** Medical Image Classification
